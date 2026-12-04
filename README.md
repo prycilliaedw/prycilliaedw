@@ -1,7 +1,6 @@
 # Prycillia Edward
 
-** Informatics Student 🇮🇩 | Exploring Data & Technology**
-
+**Informatics Student · Indonesia 🇮🇩 | Exploring Data & Technology**
 Interested in turning data into meaningful insights and building technology that solves real-world problems.
 
 ### Currently Exploring
