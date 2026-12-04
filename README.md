@@ -1,26 +1,31 @@
 # Prycillia Edward
 
-**Informatics Student · Indonesia 🇮🇩 | Exploring Data & Technology**
+**Informatics Student | Indonesia 🇮🇩**
 
-Interested in turning data into meaningful insights and building technology that solves real-world problems.
+An Informatics student interested in Data Science, Machine Learning, Deep Learning, and Geospatial Analysis. Passionate about developing data-driven solutions through technology and continuous exploration.
 
-### Currently Exploring
-- Data Science & Machine Learning
-- Computer Vision & Deep Learning
-- Geospatial Data Analysis
+### Areas of Interest
+- Data Science & Data Analysis
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Geospatial Analysis
 - Web Development
 
-### Tech Stack
+### Technical Skills
 
-**Languages & Data**  
-Python · SQL · JavaScript · PHP
+**Programming Languages**  
+Python · SQL · PHP · JavaScript
 
-**Data & Machine Learning**  
-Pandas · NumPy · Scikit-learn · TensorFlow · Google Earth Engine
+**Data Science & Machine Learning**  
+Pandas · NumPy · Scikit-learn · TensorFlow
 
-**Tools**  
+**Geospatial Technology**  
+Google Earth Engine · Satellite Image Analysis
+
+**Development Tools**  
 Git · GitHub · VS Code · Jupyter Notebook
 
-### Connect
+### Connect with Me
 
 [LinkedIn](https://linkedin.com/in/prycilliaedward) · [Instagram](https://instagram.com/prycilliaedward) · [Email](mailto:ssychssy@gmail.com) · [Kaggle](https://kaggle.com/prycilliaedward)
