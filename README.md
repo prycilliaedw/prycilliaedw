@@ -28,6 +28,4 @@ Git · GitHub · VS Code · Jupyter Notebook
 
 ### Connect with Me
 
-### Connect with Me
-
-[LinkedIn](https://linkedin.com/in/prycilliaedward) · [Instagram](https://instagram.com/prycilliaedw) · [Email](mailto:ssychssy@gmail.com) · [Kaggle](https://kaggle.com/prycilliaedward)
+[LinkedIn](https://linkedin.com/in/prycilliaedward) · [Instagram](https://instagram.com/prycilliaedw) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=ssychssy@gmail.com) · [Kaggle](https://kaggle.com/prycilliaedward)
